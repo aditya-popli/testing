@@ -1,0 +1,102 @@
+[
+  {
+    "category": "Artificial Intelligence",
+    "title": "You can do more with AI.",
+    "image": "https://images.unsplash.com/photo-1606112219348-204d7d8b94ee"
+  },
+  {
+    "category": "Productivity",
+    "title": "Enhance your productivity.",
+    "image": "https://images.unsplash.com/photo-1505238680356-667803448bb6"
+  },
+  {
+    "category": "Product",
+    "title": "Launching Apple Vision.",
+    "image": "https://images.unsplash.com/photo-1616628182506-2a85c5c5688a"
+  },
+  {
+    "category": "Health",
+    "title": "Mindfulness for better living.",
+    "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773"
+  },
+  {
+    "category": "Technology",
+    "title": "The future of robotics.",
+    "image": "https://images.unsplash.com/photo-1581090700227-4c4a6f30a0c1"
+  },
+  {
+    "category": "Education",
+    "title": "Learning made smarter.",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f"
+  },
+  {
+    "category": "Business",
+    "title": "Scaling startups efficiently.",
+    "image": "https://images.unsplash.com/photo-1556761175-4b46a572b786"
+  },
+  {
+    "category": "Travel",
+    "title": "Work from anywhere.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+  },
+  {
+    "category": "Innovation",
+    "title": "Design thinking in action.",
+    "image": "https://images.unsplash.com/photo-1581092334851-3b8cc0d3a31f"
+  },
+  {
+    "category": "Sustainability",
+    "title": "Building a greener future.",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+  },
+  {
+    "category": "Finance",
+    "title": "Smart investing strategies.",
+    "image": "https://images.unsplash.com/photo-1559526324-593bc073d938"
+  },
+  {
+    "category": "Space",
+    "title": "Exploring Mars and beyond.",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa"
+  },
+  {
+    "category": "Entertainment",
+    "title": "The rise of streaming culture.",
+    "image": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4"
+  },
+  {
+    "category": "Food",
+    "title": "Healthy meals for busy lives.",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+  },
+  {
+    "category": "Sports",
+    "title": "Training like a pro athlete.",
+    "image": "https://images.unsplash.com/photo-1505842465776-3d90f616310d"
+  },
+  {
+    "category": "Lifestyle",
+    "title": "Minimalism is the new luxury.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+  },
+  {
+    "category": "Gaming",
+    "title": "VR is changing gaming forever.",
+    "image": "https://images.unsplash.com/photo-1605902711622-cfb43c44367f"
+  },
+  {
+    "category": "Fashion",
+    "title": "Sustainable fashion trends.",
+    "image": "https://images.unsplash.com/photo-1521335629791-ce4aec67dd47"
+  },
+  {
+    "category": "Science",
+    "title": "Breakthroughs in genetics.",
+    "image": "https://images.unsplash.com/photo-1581090700227-4c4a6f30a0c1"
+  },
+  {
+    "category": "Future",
+    "title": "Imagining the world in 2050.",
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+  }
+]
